@@ -1,0 +1,10 @@
+numpy
+opencv-python
+torch
+transformers>=5.16.1
+ultralytics
+jsonschema>=3
+accelerate
+av
+scipy
+pillow
